@@ -5,8 +5,8 @@ Part 1: Student Management System
 
 
 ## Author
-- Sowjanya Aedulla
-- [@linkedin](https://www.linkedin.com/in/sowjanyaa218/)
+- Sowjanya Aedulla SDET with 7 years of experience in Automation Testing for UI-API
+- [linkedin](https://www.linkedin.com/in/sowjanyaa218/)
 
 
 ## Tech Stack
